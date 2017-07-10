@@ -1,1 +1,7 @@
-# Seja Bem Vindo(a) ao WiKi de design da SumOne!
+# Seja Bem Vindo(a) ao nosso WiKi
+
+Navegue pelas sucessões:
+
+* Sketch
+* Zeplin
+* Invision
