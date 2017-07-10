@@ -2,6 +2,6 @@
 
 Navegue pelas sucessões:
 
-* Sketch
+* [Sketch](https://github.com/alexandrecgduarte/SumOne-Designers/wiki/Sketch)
 * Zeplin
 * Invision
